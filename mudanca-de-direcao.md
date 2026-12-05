@@ -28,4 +28,4 @@ Nas fontes públicas consultadas dos casos Google Solution Challenge 2024, Datap
 5. **O que continua em aberto:** implementação, parceria, impacto, operação ou validação legal.
 
 
-Consulta em 05/12/2026. Fontes de base: comparação de originalidade, proposta unificada (em aberto) e a entrevista acima. Nenhuma decisão foi tomada por esta pesquisa.
+Consulta em 05/12/2026. Nenhuma decisão foi tomada por esta pesquisa.

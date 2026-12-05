@@ -1,6 +1,6 @@
 # Mapa dos critérios para o demo
 
-**Consulta: 05/12/2026.** Base: trechos/pesos da matriz de aderência, sequência de sete passos da proposta unificada, §10, e especificação do fluxo e das telas. [FATO] O Frila já está publicado; a ficha da [App Store](https://apps.apple.com/br/app/frila-turnos-e-vagas/id6815311991) descreve publicação de turnos, seleção/urgência, exibição de valor e check-in/check-out. [FATO] Os módulos do ConectaDF descritos nas telas são protótipo de HackTech; [INFERÊNCIA] a especificação e as telas documentam o plano de demo, mas não provam que a build atual executa. Não executei o app nem conferi cada tela ao vivo.
+**Consulta: 05/12/2026.** Base: trechos/pesos da matriz de aderência, sequência de sete passos do percurso de demo e as especificações de telas. [FATO] O Frila já está publicado; a ficha da [App Store](https://apps.apple.com/br/app/frila-turnos-e-vagas/id6815311991) descreve publicação de turnos, seleção/urgência, exibição de valor e check-in/check-out. [FATO] Os módulos do ConectaDF descritos nas telas são protótipo de HackTech; [INFERÊNCIA] a especificação e as telas documentam o plano de demo, mas não provam que a build atual executa. Não executei o app nem conferi cada tela ao vivo.
 
 **Legenda:** “base publicada” = função descrita para o Frila já no ar; “simulado/protótipo” = nova tela, dado ou regra de demonstração; “não demonstrado” = não consta do percurso atual. Se o componente não rodar de verdade no ensaio, identificá-lo como simulado.
 
