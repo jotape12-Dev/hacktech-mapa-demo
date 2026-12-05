@@ -35,4 +35,4 @@ Não coletar deficiência, raça ou gênero para ordenar pessoas. Se houver moni
 
 “Os dados públicos mostram o contexto. Ainda não medimos impacto do app. No piloto, vamos acompanhar vagas com acessibilidade informada, candidaturas concluídas e turnos concluídos; só depois de medir período e denominador poderemos relatar resultados.”
 
-**Limite:** as métricas acima são recomendações de desenho. Nenhum resultado de impacto foi encontrado nos documentos do Frila/ConnectaDF. Consulta em 05/12/2026.
+**Limite:** as métricas acima são recomendações de desenho. Nenhum resultado de impacto foi encontrado nos documentos do Frila/ConectaDF. Consulta em 05/12/2026.

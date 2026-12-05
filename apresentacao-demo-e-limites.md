@@ -12,7 +12,7 @@
 
 Fontes: [Google 2024](https://blog.google/innovation-and-ai/technology/developers-tools/meet-the-students-that-are-changing-the-world-through-technology/) · [Google Demo Day](https://www.youtube.com/watch?v=brV8mrBkswA) · [Fundação Estudar](https://www.estudarfora.org.br/projetos-hackathon-2024/) · [Miva University](https://miva.edu.ng/team-vector-the-winners-of-the-miva-ai-hackathon-2026/) · [Dataprev 2025](https://dataprev.gov.br/central-de-conteudos/noticias/projeto-de-ia-para-apoiar-estudantes-da-eja-vence-hackathon-2025).
 
-## Protocolo honesto para a demo do Frila / ConnectaDF
+## Protocolo honesto para a demo do Frila / ConectaDF
 
 1. Começar com o fluxo principal que já abre; mostrar uma jornada curta de ponta a ponta, com começo e resultado visível.
 2. Marcar cada valor, vaga e perfil criado para apresentação como “dado simulado”. Distinguir tela clicável, regra funcional, integração conectada e hipótese.

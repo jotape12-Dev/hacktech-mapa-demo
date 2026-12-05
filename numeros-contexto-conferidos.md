@@ -1,6 +1,6 @@
 # Números de contexto conferidos para o pitch
 
-**Consulta: 05/12/2026.** Os números descrevem a população/mercado; não são resultados do Frila/ConnectaDF. [FATO] = fonte primária/órgão oficial conferido; [INFERÊNCIA] = cálculo derivado; [NÃO VERIFICADO] = não confirmado em fonte primária.
+**Consulta: 05/12/2026.** Os números descrevem a população/mercado; não são resultados do Frila/ConectaDF. [FATO] = fonte primária/órgão oficial conferido; [INFERÊNCIA] = cálculo derivado; [NÃO VERIFICADO] = não confirmado em fonte primária.
 
 | Afirmação dos documentos | Resultado da conferência | Como corrigir/qualificar no pitch |
 |---|---|---|
