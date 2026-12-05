@@ -48,6 +48,6 @@ Consulta: 05/12/2026. Base de proposta fornecida pela equipe neste chat; anális
 
 1. **Fonte primária:** *Regulamento do 2º HackTech SINDESEI/DF 2026 — versão final.pdf*, anexo disponibilizado neste chat, 18 pp.; seções 1 (eixos, p. 2), 5.1 (requisitos, p. 9), 8.2 (critérios, p. 12) e 11 (originalidade, p. 17). Consultado em 05/12/2026. Texto lido diretamente do PDF original no diretório compartilhado.
 2. **Informação da equipe:** proposta atual e estado informado do Frila (produto publicado; itens em discussão e itens que ficam apenas no slide), mensagem recebida em 05/12/2026.
-3. **Contexto institucional previamente pesquisado:** checagem legal e institucional do HackTech, para limites de validação do certificado e integração SINE/Qualifica DF; consultada em 05/12/2026.
+3. **Contexto institucional previamente pesquisado:** análise institucional sobre limites de validação e de integração com SINE/Qualifica DF; consultada em 05/12/2026.
 
 Leitura de aderência, não parecer jurídico nem previsão de nota. O regulamento não garante que um júri interprete um recurso indireto como atendimento de eixo.
