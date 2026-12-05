@@ -7,6 +7,8 @@ Material público do projeto para a equipe e para a banca. Todos os links aberto
 - [matriz-eixos-criterios.md](matriz-eixos-criterios.md): aderência aos eixos e critérios, com pesos e trechos do regulamento.
 - [pitch-boas-praticas.md](pitch-boas-praticas.md): estrutura de pitch curto e perguntas prováveis da banca.
 - [apresentacao-demo-e-limites.md](apresentacao-demo-e-limites.md): como mostrar o demo sem prometer o que não funciona.
+- [fluxos/fluxo-demo.md](fluxos/fluxo-demo.md): percurso de demonstração, passo a passo, que a banca vê.
+- [fluxos/telas-demo.md](fluxos/telas-demo.md): especificação tela a tela do demo, com o que é simulado.
 - [glossario-linguagem-v1.md](glossario-linguagem-v1.md): termos recomendados e a evitar. **Pedido: validação da equipe.**
 
 ## Impacto, números e casos
