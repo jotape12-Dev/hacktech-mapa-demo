@@ -1,6 +1,6 @@
 # Matriz de aderência — proposta Frila ao 2º HackTech SINDESEI/DF 2026
 
-Consulta: 05/12/2026. Base de proposta fornecida pela equipe neste chat; análise limitada ao escopo descrito, sem fechar ou substituir a ideia. O regulamento original foi localizado em `/var/lib/openbot/OpenBot/Shared/Transfers/generated/c09f7839-5057-4b33-b27f-43b07489f3c7/Regulamento 2o HackTech SINDESEI-DF 2026 - versão final.pdf` (18 páginas) e lido para esta matriz.
+Consulta: 05/12/2026. Base de proposta fornecida pela equipe neste chat; análise limitada ao escopo descrito, sem fechar ou substituir a ideia. O regulamento original (18 páginas) foi lido para esta matriz.
 
 ## Resumo
 

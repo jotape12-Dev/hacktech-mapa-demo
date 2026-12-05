@@ -2,7 +2,7 @@
 
 # Glossário de linguagem para slides, pitch e produto
 
-**Consulta: 05/12/2026.** Orientação editorial, não enquadramento de vínculo. Baseado no público do projeto e na proposta de linguagem simples do DESIGN.md.
+**Consulta: 05/12/2026.** Orientação editorial, não enquadramento de vínculo. Baseado no público do projeto e em linguagem simples.
 
 ## Termos preferidos
 
@@ -42,4 +42,4 @@
 - **Design system:** vocabulário neutro, uma ideia por frase, verbos claros e sem atribuir status jurídico a pessoas.
 - **Dado:** “pessoas ocupadas por conta própria” ou “taxa de informalidade”, sempre reproduzindo conceito/período da fonte já conferida em numeros-contexto-conferidos.md.
 
-Fontes consultadas em 05/12/2026: proposta unificada, matriz, DESIGN.md e [App Store do Frila](https://apps.apple.com/br/app/frila-turnos-e-vagas/id6815311991). As recomendações de linguagem estão rotuladas como recomendação/inferência.
+Fontes consultadas em 05/12/2026: [App Store do Frila](https://apps.apple.com/br/app/frila-turnos-e-vagas/id6815311991). As recomendações de linguagem estão rotuladas como recomendação/inferência.
