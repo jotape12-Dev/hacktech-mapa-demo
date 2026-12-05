@@ -42,7 +42,7 @@ O PDF original do **Regulamento do 2º HackTech SINDESEI/DF 2026**, recebido com
 
 ### Cinco perguntas prováveis e resposta curta sustentada pelos documentos
 
-1. **“O que é novo se o Frila já existe?”** O app-base já existia; a proposta do HackTech acrescenta fluxo acessível e informação agregada. A inovação é incremental e deve ser demonstrada, não chamada de inédita. Comparação de originalidade · [Matriz de aderência](matriz-eixos-criterios.md).
+1. **“O que é novo se o Frila já existe?”** O app-base já existia; a proposta do HackTech acrescenta fluxo acessível e informação agregada. A inovação é incremental e deve ser demonstrada, não chamada de inédita. [Matriz de aderência](matriz-eixos-criterios.md).
 2. **“Onde está a IA?”** A demo pode mostrar uma classificação de texto de vaga fictícia ou análise simples sobre série agregada do IBGE. Se entrada ou integração for simulada, isso será identificado; recomendação individual ainda não é sustentada por dado agregado. Eixo 1.
 3. **“Como provam impacto e empregabilidade?”** Ainda não há resultados do Frila atribuíveis à proposta. Vamos medir no piloto turnos acessíveis publicados, candidaturas concluídas e check-outs concluídos, com denominador e janela definidos; os dados da PNAD são contexto, não impacto causado pelo app. Bases e métricas de impacto.
 4. **“O pagamento fica garantido após o check-out?”** O protótipo demonstra o evento; condições reais dependem de contrato e teste do provedor, incluindo confirmação, disputa, cancelamento e prazos. Não prometemos pagamento instantâneo ou renda garantida. Pagamento.
